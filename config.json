@@ -1,0 +1,13 @@
+{
+  "llm_client": {
+    "host": "http://localhost:1234",
+    "token": "",
+    "model": "liquid/lfm2-24b-a2b",
+    "system_prompt": "You are a helpful assistant.",
+    "timeout": 300
+  },
+  "code_executor": {
+    "max_lines": 50,
+    "timeout": 120
+  }
+}

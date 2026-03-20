@@ -1,0 +1,4 @@
+rich
+transformers
+torch
+requests
